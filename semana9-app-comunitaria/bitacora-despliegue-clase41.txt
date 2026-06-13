@@ -1,0 +1,64 @@
+BITÁCORA DE DESPLIEGUE - CLASE 41
+
+Nombre: David Casanova
+Fecha: 12 de junio del 2026
+Entorno usado: GitHub Codespaces
+
+1. ¿Qué significa desplegar o levantar una aplicación?
+Respuesta: Significa iniciar la aplicación para que quede ejecutándose en un servidor y pueda responder solicitudes de los usuarios a través de sus rutas.
+
+2. ¿Qué diferencia hay entre código escrito y aplicación ejecutándose?
+Respuesta: El código escrito es el archivo con las instrucciones del programa. La aplicación ejecutándose es ese código funcionando en memoria mediante Node.js y respondiendo peticiones.
+
+3. ¿Qué variable de entorno se usó para definir el puerto?
+Respuesta: PORT.
+
+4. ¿Qué puerto se usó?
+Respuesta: El puerto definido en la variable PORT. Si no existe esa variable, se utiliza el puerto 3000 por defecto.
+
+5. ¿Qué rutas fueron verificadas?
+Respuesta:
+- /
+- /saludo
+- /estado
+- /api/info
+
+6. ¿Qué respuesta entregó la ruta /estado?
+Respuesta:
+Un objeto JSON con la siguiente información:
+- estado
+- servicio
+- entorno
+- puerto
+- fecha
+
+Ejemplo:
+{
+  "estado": "activo",
+  "servicio": "App Comunitaria",
+  "entorno": "development",
+  "puerto": 3000,
+  "fecha": "2026-06-12T00:00:00.000Z"
+}
+
+7. ¿Qué ocurrió al consultar una ruta inexistente?
+Respuesta: Se ejecutó el middleware de error 404 y se devolvió una respuesta JSON con:
+{
+  "error": "Ruta no encontrada",
+  "mensaje": "Verifique la dirección consultada."
+}
+
+8. ¿Por qué el archivo .env no debe subirse a GitHub?
+Respuesta: Porque puede contener información sensible como variables de entorno, configuraciones privadas, contraseñas, claves API y otros datos que no deben hacerse públicos.
+
+9. ¿Qué aprendí sobre disponibilidad de una aplicación?
+Respuesta: Que una aplicación está disponible cuando el servidor está ejecutándose correctamente, escuchando en un puerto y respondiendo a las rutas configuradas.
+
+10. ¿Qué debo revisar antes de decir que una aplicación funciona?
+Respuesta:
+- Que el servidor haya iniciado correctamente.
+- Que no existan errores en la consola.
+- Que el puerto esté activo.
+- Que las rutas respondan correctamente.
+- Que las variables de entorno estén configuradas adecuadamente.
+- Que las respuestas sean las esperadas.
