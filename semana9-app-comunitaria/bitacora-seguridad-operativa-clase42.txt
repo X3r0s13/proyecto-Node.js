@@ -1,0 +1,40 @@
+BITÁCORA DE SEGURIDAD OPERATIVA - CLASE 42
+
+Nombre: David Casanova
+Fecha: 16 de junio del 2026
+
+1. ¿Qué significa seguridad operativa aplicada?
+Respuesta: Es el conjunto de prácticas y medidas para proteger una aplicación, sus datos y sus credenciales mientras está funcionando.
+
+2. ¿Qué es el principio de mínimo privilegio?
+Respuesta: Significa otorgar únicamente los permisos necesarios para realizar una tarea y no más de los indispensables.
+
+3. ¿Qué significa exposición mínima?
+Respuesta: Significa mostrar solo la información necesaria y evitar revelar datos internos o sensibles de la aplicación.
+
+4. ¿Para qué sirve .gitignore?
+Respuesta: Sirve para indicar a Git qué archivos o carpetas no deben subirse al repositorio.
+
+5. ¿Por qué .env no debe subirse a GitHub?
+Respuesta: Porque puede contener información sensible, como tokens, contraseñas o configuraciones privadas.
+
+6. ¿Qué datos podrían ser sensibles en este proyecto?
+Respuesta: El TELEGRAM_BOT_TOKEN, las variables de entorno y cualquier credencial o clave privada.
+
+7. ¿Qué archivos no deberían subirse al repositorio?
+Respuesta: El archivo .env, archivos con credenciales, datos privados y otros archivos indicados en .gitignore.
+
+8. ¿Qué rutas deberían mantenerse públicas?
+Respuesta: Las rutas "/", "/saludo", "/estado" y "/api/info", ya que muestran información básica y controlada.
+
+9. ¿Qué rutas deberían limitar información?
+Respuesta: La ruta "/diagnostico" y cualquier otra que pueda exponer información interna o sensible.
+
+10. ¿Qué cambio se hizo en /estado?
+Respuesta: Se simplificó la respuesta para mostrar únicamente el estado de la aplicación y un mensaje de disponibilidad.
+
+11. ¿Qué muestra /diagnostico y qué no debe mostrar?
+Respuesta: Muestra el entorno de ejecución y si el token de Telegram está configurado, pero no debe mostrar el valor real del token ni otras credenciales.
+
+12. ¿Qué aprendí sobre proteger credenciales?
+Respuesta: Aprendí que las credenciales deben almacenarse en variables de entorno, no deben imprimirse en consola ni subirse a GitHub.
