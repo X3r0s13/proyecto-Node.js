@@ -1,0 +1,55 @@
+BITÁCORA DE CONTINUIDAD Y DIAGNÓSTICO - CLASE 43
+
+Nombre: David Casanova
+Fecha: 17 de junio del 2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es continuidad operativa?
+Respuesta: Es la capacidad de una aplicación o sistema para mantenerse funcionando y recuperarse rápidamente 
+ante fallos o errores, minimizando las interrupciones del servicio.
+
+2. ¿Qué es PM2?
+Respuesta: PM2 es un administrador de procesos para aplicaciones Node.js que permite ejecutar aplicaciones 
+en segundo plano, monitorearlas y reiniciarlas automáticamente en caso de fallos.
+
+3. ¿Qué comando usé para iniciar la aplicación con PM2?
+Respuesta: pm2 start app.js --name mi-app
+
+4. ¿Qué comando usé para listar procesos?
+Respuesta: pm2 list
+
+5. ¿Qué comando usé para detener la aplicación?
+Respuesta: pm2 stop mi-app
+
+6. ¿Qué comando usé para reiniciar la aplicación?
+Respuesta: pm2 restart mi-app
+
+7. ¿Qué comando usé para revisar logs?
+Respuesta: pm2 logs mi-app
+
+8. ¿Qué error simulé?
+Respuesta: Se simuló un error operativo mediante la ruta: /fallo-controlado
+Esta ruta genera intencionalmente un error para practicar diagnóstico.
+
+9. ¿Qué mensaje apareció en logs?
+Respuesta: ERROR_SIMULADO: Se ejecutó la ruta /fallo-controlado para práctica de diagnóstico.
+
+10. ¿Cuál fue la causa probable del error?
+Respuesta: El error fue provocado deliberadamente al acceder a la ruta /fallo-controlado, la cual está 
+diseñada para generar un mensaje de error controlado y una respuesta con estado 500.
+
+11. ¿Cómo corregí el error?
+Respuesta: No fue necesario corregir código, ya que el error era intencional. Simplemente se dejó de acceder
+a la ruta /fallo-controlado y se verificó que las demás rutas funcionaran correctamente.
+
+12. ¿Qué rutas verifiqué después de corregir?
+Respuesta:
+- /
+- /saludo
+- /estado
+- /api/info
+- /diagnostico
+
+13. ¿Qué debo evitar al tomar capturas de logs?
+Respuesta: Debo evitar mostrar información sensible como tokens, contraseñas, claves API, credenciales, direcciones IP privadas 
+o cualquier dato confidencial. En este caso, el programa incluso evita imprimir el valor de TELEGRAM_BOT_TOKEN por motivos de seguridad.
