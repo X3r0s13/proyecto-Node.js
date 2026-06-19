@@ -1,0 +1,46 @@
+BITÁCORA DE DOCUMENTACIÓN E IA - CLASE 44
+
+Nombre: David Casanova
+Fecha: 18 de junio del 2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un procedimiento técnico?
+Respuesta: Es un documento que describe paso a paso cómo realizar una tarea técnica de manera ordenada, segura y repetible, permitiendo que cualquier persona pueda ejecutarla correctamente.
+
+2. ¿Por qué documentar evita depender de una sola persona?
+Respuesta: Porque el conocimiento queda registrado y cualquier integrante puede consultar el procedimiento, reduciendo la dependencia de una única persona y facilitando la continuidad del trabajo.
+
+3. ¿Qué diferencia hay entre Codespaces, hosting compartido, VPS y nube?
+Respuesta:
+- Codespaces: entorno de desarrollo en línea basado en contenedores.
+- Hosting compartido: varios usuarios comparten los recursos de un mismo servidor.
+- VPS: servidor virtual con recursos dedicados y mayor control.
+- Nube: infraestructura escalable bajo demanda con múltiples servicios y alta flexibilidad.
+
+4. ¿Qué es cPanel?
+Respuesta: Es un panel de control gráfico que permite administrar servicios de hosting, dominios, bases de datos, correos electrónicos y archivos sin necesidad de usar comandos.
+
+5. ¿Qué archivos no deben subirse al repositorio?
+Respuesta: No deben subirse archivos temporales, dependencias instaladas, credenciales, archivos de configuración sensibles, carpetas de subida de usuarios y datos generados automáticamente.
+
+6. ¿Qué función cumple .gitignore?
+Respuesta: Indicar a Git qué archivos y carpetas deben ignorarse para que no sean añadidos ni enviados al repositorio.
+
+7. ¿Qué función cumple .gitkeep?
+Respuesta: Permitir que Git conserve una carpeta vacía dentro del repositorio, ya que Git no almacena directorios sin archivos.
+
+8. ¿Qué carpeta se preparó para archivos subidos?
+Respuesta: La carpeta "uploads".
+
+9. ¿Por qué los archivos dentro de uploads no deben subirse automáticamente?
+Respuesta: Porque contienen archivos generados por los usuarios o por la aplicación, pueden ocupar mucho espacio, 
+cambiar constantemente y podrían incluir información privada o innecesaria para el código fuente.
+
+10. ¿Qué consulta segura hice a IA?
+Respuesta: Una consulta sobre conceptos técnicos, configuración, programación o procedimientos sin compartir datos personales, contraseñas ni información confidencial.
+
+11. ¿Qué información evité compartir con IA?
+Respuesta: Contraseñas, claves API, tokens, datos personales sensibles, credenciales de acceso y archivos confidenciales del proyecto.
+
+12. ¿Qué parte del procedimiento verifiqué manualmente?
+Respuesta: El funcionamiento correcto de los comandos, la estructura de carpetas, la configuración del repositorio y el resultado final de cada paso realizado.
